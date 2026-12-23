@@ -1,0 +1,119 @@
+/* Logo */
+#panel .macos-apple-button {
+  -natural-hpadding: 9px;
+  -minimum-hpadding: 7px;
+}
+#panel .macos-apple-button .macos-apple-logo {
+  icon-size: 20px;
+}
+
+/* Menu */
+.popup-menu-content.macos-apple-menu {
+  min-width: 262px;
+  padding: 6px !important;
+  border-radius: 14px !important;
+  background-color: rgba(34, 34, 38, 0.82) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+.popup-menu-content.macos-apple-menu .popup-menu-item {
+  padding: 4px 10px !important;
+  min-height: 18px;
+  border-radius: 7px !important;
+  font-size: 10pt;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.95);
+}
+.popup-menu-content.macos-apple-menu .popup-menu-item:hover,
+.popup-menu-content.macos-apple-menu .popup-menu-item:focus,
+.popup-menu-content.macos-apple-menu .popup-menu-item:selected {
+  background-color: #0a5fd6 !important;
+  color: white !important;
+}
+.popup-menu-content.macos-apple-menu .popup-menu-item:insensitive {
+  color: rgba(255, 255, 255, 0.35);
+}
+.popup-menu-content.macos-apple-menu .popup-menu-item .popup-menu-ornament {
+  width: 0;
+}
+.popup-menu-content.macos-apple-menu .popup-separator-menu-item {
+  padding: 3px 10px !important;
+  background-color: transparent !important;
+}
+.popup-menu-content.macos-apple-menu .popup-sub-menu {
+  background-color: rgba(255, 255, 255, 0.06) !important;
+  border-radius: 9px;
+  border: none;
+  margin: 2px 0;
+  max-width: 300px;
+}
+.macos-apple-shortcut {
+  color: rgba(255, 255, 255, 0.42);
+  font-size: 9pt;
+}
+.popup-menu-item:selected .macos-apple-shortcut,
+.popup-menu-item:hover .macos-apple-shortcut {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Dialogs */
+.macos-about,
+.macos-force-quit {
+  background-color: rgba(40, 40, 44, 0.97) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  border-radius: 20px !important;
+}
+.macos-about-content {
+  spacing: 6px;
+  padding: 10px 14px;
+}
+.macos-about-icon {
+  icon-size: 112px;
+}
+.macos-about-title {
+  font-size: 19pt;
+  font-weight: 700;
+  color: white;
+  padding-bottom: 8px;
+}
+.macos-about-key {
+  font-weight: 600;
+  font-size: 10pt;
+  color: rgba(255, 255, 255, 0.92);
+}
+.macos-about-value {
+  font-size: 10pt;
+  color: rgba(255, 255, 255, 0.6);
+}
+.macos-force-quit-content {
+  width: 400px;
+  spacing: 9px;
+}
+.macos-force-quit-title {
+  font-size: 13pt;
+  font-weight: 700;
+  color: white;
+}
+.macos-force-quit-text {
+  font-size: 10pt;
+  color: rgba(255, 255, 255, 0.65);
+}
+.macos-force-quit-list {
+  height: 220px;
+  padding: 5px;
+  border-radius: 12px;
+  background-color: rgba(0, 0, 0, 0.25);
+}
+.macos-force-quit-row {
+  padding: 5px 9px;
+  border-radius: 8px;
+  color: rgba(255, 255, 255, 0.95);
+}
+.macos-force-quit-row:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+.macos-force-quit-row:selected {
+  background-color: #0a5fd6;
+}
+.macos-force-quit-row-box {
+  spacing: 10px;
+}

@@ -1,0 +1,8 @@
+{
+  "uuid": "macos-apple-menu@luis.local",
+  "name": "macOS Apple Menu",
+  "description": "Menu do logo na barra superior: Sobre Este Computador, Ajustes, Itens Recentes, Forçar Encerrar, Repousar, Reiniciar, Desligar.",
+  "shell-version": ["51"],
+  "settings-schema": "org.gnome.shell.extensions.macos-apple-menu",
+  "version": 1
+}

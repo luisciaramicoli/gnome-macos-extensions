@@ -1,0 +1,7 @@
+{
+  "uuid": "macos-hud@luis.local",
+  "name": "macOS HUD",
+  "description": "Alt+Tab com ícones grandes e indicador de volume e brilho no estilo do macOS.",
+  "shell-version": ["51"],
+  "version": 1
+}

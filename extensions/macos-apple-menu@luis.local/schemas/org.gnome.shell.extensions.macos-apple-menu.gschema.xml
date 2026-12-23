@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.macos-apple-menu" path="/org/gnome/shell/extensions/macos-apple-menu/">
+    <key name="force-quit" type="as">
+      <default>['&lt;Super&gt;&lt;Alt&gt;Escape']</default>
+      <summary>Abrir a janela Forçar Encerrar</summary>
+    </key>
+  </schema>
+</schemalist>

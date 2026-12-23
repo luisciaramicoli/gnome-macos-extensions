@@ -1,0 +1,55 @@
+/* Desktop, dock and title bar menus. Same look as the logo menu. */
+.popup-menu.background-menu .popup-menu-content,
+.popup-menu.app-menu .popup-menu-content,
+.popup-menu.window-menu .popup-menu-content {
+  min-width: 190px;
+  padding: 6px !important;
+  border-radius: 14px !important;
+  background-color: rgba(34, 34, 38, 0.82) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+.popup-menu.background-menu .popup-menu-item,
+.popup-menu.app-menu .popup-menu-item,
+.popup-menu.window-menu .popup-menu-item {
+  padding: 4px 10px !important;
+  min-height: 18px;
+  border-radius: 7px !important;
+  font-size: 10pt;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.95) !important;
+}
+.popup-menu.background-menu .popup-menu-item:hover,
+.popup-menu.app-menu .popup-menu-item:hover,
+.popup-menu.window-menu .popup-menu-item:hover,
+.popup-menu.background-menu .popup-menu-item:focus,
+.popup-menu.app-menu .popup-menu-item:focus,
+.popup-menu.window-menu .popup-menu-item:focus,
+.popup-menu.background-menu .popup-menu-item:selected,
+.popup-menu.app-menu .popup-menu-item:selected,
+.popup-menu.window-menu .popup-menu-item:selected {
+  background-color: #0a5fd6 !important;
+  color: white !important;
+}
+.popup-menu.background-menu .popup-menu-item:insensitive,
+.popup-menu.app-menu .popup-menu-item:insensitive,
+.popup-menu.window-menu .popup-menu-item:insensitive {
+  color: rgba(255, 255, 255, 0.35) !important;
+}
+.popup-menu.background-menu .popup-separator-menu-item,
+.popup-menu.app-menu .popup-separator-menu-item,
+.popup-menu.window-menu .popup-separator-menu-item {
+  padding: 0 10px !important;
+  min-height: 11px;
+  background-color: transparent !important;
+}
+.popup-menu.background-menu .popup-sub-menu,
+.popup-menu.app-menu .popup-sub-menu,
+.popup-menu.window-menu .popup-sub-menu {
+  background-color: rgba(255, 255, 255, 0.06) !important;
+  border-radius: 9px !important;
+  margin: 2px 0;
+}
+/* Leave room for the enlarged dock icon */
+.popup-menu.dock-app-menu {
+  -boxpointer-gap: 34px;
+}

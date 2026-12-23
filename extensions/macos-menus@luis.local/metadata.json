@@ -1,0 +1,7 @@
+{
+  "uuid": "macos-menus@luis.local",
+  "name": "macOS Menus",
+  "description": "Menus de botão direito compactos, de vidro e com seleção azul.",
+  "shell-version": ["51"],
+  "version": 1
+}

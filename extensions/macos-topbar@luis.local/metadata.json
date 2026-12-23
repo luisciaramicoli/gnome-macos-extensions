@@ -1,0 +1,7 @@
+{
+  "uuid": "macos-topbar@luis.local",
+  "name": "macOS Top Bar",
+  "description": "Barra superior estilo macOS: nome do app em foco à esquerda, relógio no canto direito, barra fina.",
+  "shell-version": ["51"],
+  "version": 1
+}

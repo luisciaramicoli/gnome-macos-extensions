@@ -1,0 +1,53 @@
+/* Volume and brightness */
+.osd-window.macos-osd {
+  width: 172px;
+  min-height: 172px;
+  padding: 14px 14px 18px 14px !important;
+  margin-bottom: 150px !important;
+  spacing: 8px;
+  border-radius: 26px !important;
+  background-color: rgba(34, 34, 38, 0.62) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  color: white;
+}
+.osd-window.macos-osd StIcon {
+  icon-size: 84px;
+  color: rgba(255, 255, 255, 0.95);
+}
+.osd-window.macos-osd StLabel {
+  font-size: 9.5pt;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.72);
+  padding-bottom: 8px;
+}
+.osd-window.macos-osd .macos-osd-bar {
+  width: 158px;
+  height: 7px;
+}
+
+/* Alt+Tab */
+.switcher-popup .switcher-list.macos-switcher {
+  padding: 16px 16px 38px 16px !important;
+  border-radius: 30px !important;
+  background-color: rgba(34, 34, 38, 0.62) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+}
+.switcher-popup .switcher-list.macos-switcher .switcher-list-item-container {
+  spacing: 4px;
+}
+.switcher-popup .switcher-list.macos-switcher .item-box.item-box {
+  padding: 9px !important;
+  border-radius: 24px !important;
+  border: none !important;
+  background-color: transparent !important;
+}
+.switcher-popup .switcher-list.macos-switcher .item-box.item-box:selected,
+.switcher-popup .switcher-list.macos-switcher .item-box.item-box:highlighted {
+  background-color: rgba(255, 255, 255, 0.17) !important;
+  box-shadow: none !important;
+}
+.macos-switcher-name {
+  color: white;
+  font-size: 10.5pt;
+  font-weight: 500;
+}

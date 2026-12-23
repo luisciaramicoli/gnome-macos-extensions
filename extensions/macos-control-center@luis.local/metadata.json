@@ -1,0 +1,7 @@
+{
+  "uuid": "macos-control-center@luis.local",
+  "name": "macOS Control Center",
+  "description": "Menu rápido estilo Central de Controle do macOS, com Tocando Agora.",
+  "shell-version": ["51"],
+  "version": 1
+}

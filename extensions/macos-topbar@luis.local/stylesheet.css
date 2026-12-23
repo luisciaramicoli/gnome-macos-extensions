@@ -1,0 +1,62 @@
+/* Thin, clean macOS-like menu bar */
+#panel.macos-topbar {
+  height: 28px;
+  font-size: 10pt;
+  font-weight: 500;
+}
+#panel.macos-topbar .panel-button {
+  padding: 0 9px;
+  -natural-hpadding: 9px;
+  -minimum-hpadding: 6px;
+  border-radius: 6px;
+  margin: 3px 0;
+}
+#panel.macos-topbar .macos-topbar-appname {
+  font-weight: 700;
+}
+#panel.macos-topbar .macos-topbar-appname-bin,
+#panel.macos-topbar .macos-topbar-appname-bin:hover {
+  background-color: transparent;
+  box-shadow: none;
+}
+#panel.macos-topbar .clock-display .clock {
+  font-weight: 600;
+}
+
+/* Same weight for every item, like the macOS menu bar */
+#panel.macos-topbar .panel-button,
+#panel.macos-topbar .panel-button StLabel,
+#panel.macos-topbar .power-status StLabel {
+  font-weight: 600;
+}
+/* Less gap between the logo and the app name */
+#panel.macos-topbar .macos-topbar-appname-bin {
+  padding-left: 4px;
+}
+
+/* ---- Desktop widgets (Glass Widgets) in the macOS style ----
+   Same width so they line up, SF Pro font, macOS-like corner radius. */
+.glass-widget-container .glass-card {
+  border-radius: 22px;
+  padding: 14px 18px;
+}
+.glass-widget-container .glass-clock-card,
+.glass-widget-container .glass-stats-card {
+  width: 330px;
+}
+.glass-widget-container .glass-card StLabel {
+  font-family: "SF Pro Display", "Inter", sans-serif;
+}
+
+/* More transparent widgets: light tint, thin border, shadowed text */
+.glass-widget-container .glass-card,
+.glass-widget-container .glass-card.blur-my-shell,
+.glass-widget-container .glass-card.glass-reflection-enabled {
+  background-color: rgba(255, 255, 255, 0.06);
+  background-gradient-direction: none;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: none;
+}
+.glass-widget-container .glass-card StLabel {
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}

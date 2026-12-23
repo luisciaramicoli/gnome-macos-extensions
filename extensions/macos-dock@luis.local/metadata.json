@@ -1,0 +1,7 @@
+{
+  "uuid": "macos-dock@luis.local",
+  "name": "macOS Dock",
+  "description": "Complementa o Dash to Dock: ícones que ampliam ao passar o mouse e pulam ao abrir um app.",
+  "shell-version": ["51"],
+  "version": 1
+}

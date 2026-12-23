@@ -1,0 +1,92 @@
+.notification-banner.macos-banner {
+  width: 356px;
+  min-height: 0;
+  margin: 10px 12px;
+  padding: 11px 14px 11px 11px;
+  border-radius: 20px;
+  background-color: rgba(38, 38, 42, 0.86) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.38) !important;
+}
+.notification-banner.macos-banner:hover {
+  background-color: rgba(48, 48, 53, 0.92) !important;
+}
+.message.macos-banner .message-box,
+.message.macos-banner .message-box:first-child {
+  margin: 0;
+  padding: 0;
+  spacing: 11px;
+}
+.message.macos-banner .message-box .message-content {
+  padding: 0;
+  spacing: 1px;
+}
+.macos-banner .macos-banner-icon {
+  icon-size: 38px;
+}
+.macos-banner .macos-banner-icon.symbolic {
+  icon-size: 22px;
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+  color: white;
+  background-color: #8e8e93;
+}
+.macos-banner .message-icon {
+  icon-size: 34px;
+  border-radius: 7px;
+  padding: 0;
+  margin: 0;
+}
+.macos-banner .macos-banner-title-row {
+  spacing: 8px;
+  min-height: 19px;
+}
+.macos-banner .message-title {
+  font-weight: 700;
+  font-size: 10pt;
+  color: rgba(255, 255, 255, 0.96);
+}
+.macos-banner .message-body {
+  font-weight: 400;
+  font-size: 10pt;
+  color: rgba(255, 255, 255, 0.86);
+}
+.macos-banner .event-time {
+  font-size: 8.5pt;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.5);
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.macos-banner .macos-banner-close {
+  padding: 2px !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  width: 14px;
+  height: 14px;
+  border-radius: 99px;
+  color: rgba(255, 255, 255, 0.9);
+  background-color: rgba(255, 255, 255, 0.18);
+}
+.macos-banner .macos-banner-close StIcon {
+  icon-size: 11px !important;
+}
+.macos-banner .message-action-bin {
+  padding: 9px 0 0 49px;
+}
+.macos-banner .notification-buttons-bin {
+  spacing: 7px;
+}
+.macos-banner .notification-button {
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 9.5pt;
+  background-color: rgba(255, 255, 255, 0.14);
+  color: white;
+  border: none;
+}
+.macos-banner .notification-button:hover {
+  background-color: rgba(255, 255, 255, 0.24);
+}

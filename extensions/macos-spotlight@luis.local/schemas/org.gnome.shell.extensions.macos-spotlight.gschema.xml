@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.macos-spotlight" path="/org/gnome/shell/extensions/macos-spotlight/">
+    <key name="toggle-spotlight" type="as">
+      <default>['&lt;Super&gt;space']</default>
+      <summary>Abrir ou fechar o Spotlight</summary>
+    </key>
+  </schema>
+</schemalist>

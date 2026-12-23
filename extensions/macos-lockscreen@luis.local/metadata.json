@@ -1,0 +1,8 @@
+{
+  "uuid": "macos-lockscreen@luis.local",
+  "name": "macOS Lock Screen",
+  "description": "Tela de bloqueio estilo macOS: data acima de um relógio grande, campo de senha em pílula, notificações em vidro.",
+  "shell-version": ["51"],
+  "session-modes": ["user", "unlock-dialog"],
+  "version": 1
+}

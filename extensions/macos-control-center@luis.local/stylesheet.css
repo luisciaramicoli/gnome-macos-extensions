@@ -1,0 +1,177 @@
+/* Panel */
+.quick-settings.macos-cc {
+  padding: 13px !important;
+  border-radius: 28px !important;
+  background-color: rgba(34, 34, 38, 0.80) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.42) !important;
+}
+.quick-settings.macos-cc .quick-settings-grid {
+  width: 344px;
+  spacing-rows: 10px;
+  spacing-columns: 10px;
+}
+
+/* Cards */
+.quick-settings.macos-cc .macos-cc-card,
+.quick-settings.macos-cc .quick-toggle,
+.quick-settings.macos-cc .quick-toggle-has-menu {
+  background-color: rgba(255, 255, 255, 0.10) !important;
+  border: 1px solid rgba(255, 255, 255, 0.07) !important;
+  box-shadow: none !important;
+  border-radius: 20px;
+}
+.quick-settings.macos-cc .quick-toggle:checked,
+.quick-settings.macos-cc .quick-toggle:checked:active {
+  background-color: rgba(255, 255, 255, 0.10) !important;
+}
+.quick-settings.macos-cc .quick-toggle:hover,
+.quick-settings.macos-cc .quick-toggle:checked:hover,
+.quick-settings.macos-cc .quick-toggle-has-menu:hover {
+  background-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Toggles: neutral tile, only the round icon lights up */
+.quick-settings.macos-cc .quick-toggle,
+.quick-settings.macos-cc .quick-toggle-has-menu {
+  min-width: 0;
+  max-width: none;
+  min-height: 54px;
+  padding: 0;
+  color: rgba(255, 255, 255, 0.95) !important;
+}
+.quick-settings.macos-cc .quick-toggle-has-menu .quick-toggle,
+.quick-settings.macos-cc .quick-toggle-has-menu .quick-toggle:hover,
+.quick-settings.macos-cc .quick-toggle-has-menu .quick-toggle:checked,
+.quick-settings.macos-cc .quick-toggle-has-menu .quick-toggle:checked:hover {
+  min-width: 0;
+  min-height: 52px;
+  background-color: transparent !important;
+  border-color: transparent !important;
+}
+.quick-settings.macos-cc .quick-toggle > StBoxLayout {
+  spacing: 9px;
+  padding: 0 6px 0 10px;
+}
+.quick-settings.macos-cc .quick-toggle .quick-toggle-icon {
+  icon-size: 17px;
+  width: 34px;
+  height: 34px;
+  margin: 0;
+  padding: 0;
+  border-radius: 17px;
+  color: white;
+  background-color: rgba(255, 255, 255, 0.16);
+}
+.quick-settings.macos-cc .quick-toggle:checked .quick-toggle-icon {
+  background-color: #0a84ff;
+}
+.quick-settings.macos-cc .quick-toggle .quick-toggle-title {
+  font-weight: 600;
+  font-size: 10pt;
+  color: rgba(255, 255, 255, 0.95);
+}
+.quick-settings.macos-cc .quick-toggle .quick-toggle-subtitle {
+  font-weight: 400;
+  font-size: 8.5pt;
+  color: rgba(255, 255, 255, 0.55);
+}
+.quick-settings.macos-cc .quick-toggle-separator {
+  background-color: transparent !important;
+  width: 0;
+}
+.quick-settings.macos-cc .quick-toggle-has-menu .quick-toggle-menu-button,
+.quick-settings.macos-cc .quick-toggle-has-menu .quick-toggle-menu-button:checked,
+.quick-settings.macos-cc .quick-toggle-has-menu .quick-toggle-menu-button:checked:hover {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 20px 20px 0;
+  padding: 0 9px 0 4px !important;
+  color: rgba(255, 255, 255, 0.45) !important;
+}
+.quick-settings.macos-cc .quick-toggle-has-menu .quick-toggle-menu-button:hover {
+  color: white !important;
+}
+.quick-settings.macos-cc .quick-toggle-has-menu .quick-toggle-menu-button StIcon {
+  icon-size: 13px !important;
+}
+
+/* Sliders */
+.quick-settings.macos-cc .macos-cc-slider {
+  padding: 9px 13px 10px 13px;
+  spacing: 5px;
+}
+.quick-settings.macos-cc .macos-cc-slider-title {
+  font-weight: 600;
+  font-size: 10pt;
+  color: rgba(255, 255, 255, 0.95);
+}
+.quick-settings.macos-cc .quick-slider .icon-button {
+  padding: 3px !important;
+  background-color: transparent;
+  color: rgba(255, 255, 255, 0.75);
+}
+.quick-settings.macos-cc .quick-slider .icon-button:hover {
+  color: white;
+}
+.quick-settings.macos-cc .quick-slider .slider-bin {
+  padding: 0 4px;
+}
+.quick-settings.macos-cc .quick-slider .slider {
+  height: 22px;
+  color: white;
+  -slider-handle-radius: 11px;
+  -barlevel-height: 22px;
+  -barlevel-background-color: rgba(255, 255, 255, 0.16);
+  -barlevel-active-background-color: rgba(255, 255, 255, 0.92);
+}
+
+/* Now playing */
+.quick-settings.macos-cc .macos-cc-media {
+  padding: 9px 11px 9px 9px;
+}
+.quick-settings.macos-cc .macos-cc-media-row {
+  spacing: 10px;
+}
+.quick-settings.macos-cc .macos-cc-cover {
+  icon-size: 42px;
+  border-radius: 9px;
+}
+.quick-settings.macos-cc .macos-cc-media-title {
+  font-weight: 600;
+  font-size: 10pt;
+  color: rgba(255, 255, 255, 0.95);
+}
+.quick-settings.macos-cc .macos-cc-media-artist {
+  font-size: 9pt;
+  color: rgba(255, 255, 255, 0.55);
+}
+.quick-settings.macos-cc .macos-cc-media-button {
+  padding: 7px;
+  border-radius: 99px;
+  color: white;
+}
+.quick-settings.macos-cc .macos-cc-media-button:hover {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+.quick-settings.macos-cc .macos-cc-media-button StIcon {
+  icon-size: 16px;
+}
+
+/* Bottom row: battery and round buttons */
+.quick-settings.macos-cc .quick-settings-system-item .icon-button,
+.quick-settings.macos-cc .quick-settings-system-item .quick-toggle {
+  min-height: 28px !important;
+  border-radius: 99px;
+  background-color: rgba(255, 255, 255, 0.10) !important;
+}
+.quick-settings.macos-cc .quick-settings-system-item .icon-button:hover {
+  background-color: rgba(255, 255, 255, 0.20) !important;
+}
+.quick-settings.macos-cc .quick-settings-system-item .quick-toggle .quick-toggle-icon {
+  width: 16px;
+  height: 16px;
+  icon-size: 16px;
+  background-color: transparent;
+}

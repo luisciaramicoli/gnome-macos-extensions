@@ -1,0 +1,7 @@
+{
+  "uuid": "macos-windows@luis.local",
+  "name": "macOS Windows",
+  "description": "Abrir e fechar janelas com o zoom suave do macOS (substitui o Burn My Windows).",
+  "shell-version": ["51"],
+  "version": 1
+}

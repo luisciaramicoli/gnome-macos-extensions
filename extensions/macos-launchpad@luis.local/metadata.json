@@ -1,0 +1,7 @@
+{
+  "uuid": "macos-launchpad@luis.local",
+  "name": "macOS Launchpad",
+  "description": "Deixa a grade de apps do GNOME no estilo Launchpad do macOS: tela cheia, sem miniaturas de áreas de trabalho, grade 7x5.",
+  "shell-version": ["51"],
+  "version": 1
+}

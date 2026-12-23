@@ -1,0 +1,53 @@
+/* Launchpad look for the GNOME app grid */
+.launchpad .apps-scroll-view { padding: 24px 96px; }
+
+.launchpad .icon-grid .overview-tile {
+  background-color: transparent;
+  border-radius: 22px;
+  padding: 10px;
+}
+.launchpad .icon-grid .overview-tile:hover,
+.launchpad .icon-grid .overview-tile:focus {
+  background-color: rgba(255, 255, 255, 0.10);
+}
+.launchpad .icon-grid .overview-tile:active {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+.launchpad .icon-grid .overview-tile .overview-icon-label,
+.launchpad .icon-grid .overview-tile StLabel {
+  color: #fff;
+  font-size: 10.5pt;
+  font-weight: 500;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+/* App folders: frosted rounded square like macOS */
+.launchpad .overview-tile.app-folder {
+  background-color: rgba(255, 255, 255, 0.14);
+  border-radius: 24px;
+}
+
+/* Small, pill-shaped search field centered at the top */
+.launchpad .search-entry {
+  width: 240px;
+  min-height: 30px;
+  padding: 4px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  box-shadow: none;
+}
+.launchpad .search-entry:focus {
+  background-color: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.30);
+}
+
+/* Page dots */
+.launchpad .page-indicator { padding: 12px 6px; }
+.launchpad .page-indicator .page-indicator-icon {
+  width: 7px;
+  height: 7px;
+  border-radius: 7px;
+  background-color: #fff;
+}

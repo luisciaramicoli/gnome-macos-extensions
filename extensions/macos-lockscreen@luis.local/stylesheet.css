@@ -1,0 +1,88 @@
+/* ---- Clock: small date on top, huge bold time, placed high like macOS ---- */
+.unlock-dialog-clock.macos-lock-clock {
+  spacing: 0;
+}
+.unlock-dialog-clock.macos-lock-clock .unlock-dialog-clock-date {
+  font-family: "SF Pro Display", "Inter", sans-serif;
+  font-size: 17pt;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.88);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+  padding-top: 0;
+}
+.unlock-dialog-clock.macos-lock-clock .unlock-dialog-clock-time {
+  font-family: "SF Pro Display", "Inter", sans-serif;
+  font-size: 100pt;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.92);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.30);
+  padding-top: 0;
+}
+.unlock-dialog-clock.macos-lock-clock .unlock-dialog-clock-hint {
+  font-size: 10.5pt;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.65);
+  padding-top: 24px;
+}
+
+/* ---- Password page: name + pill-shaped frosted field ---- */
+.unlock-dialog .user-widget.vertical .user-widget-label {
+  font-size: 13pt;
+  font-weight: 600;
+  color: #fff;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+  padding-top: 12px;
+}
+.unlock-dialog .login-dialog-prompt-layout {
+  width: 22em;
+}
+.unlock-dialog .login-dialog-prompt-entry {
+  min-width: 260px;
+  height: 1.4em;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background-color: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  box-shadow: none;
+  caret-color: #fff;
+}
+.unlock-dialog .login-dialog-prompt-entry:focus {
+  border-color: rgba(255, 255, 255, 0.40);
+  background-color: rgba(255, 255, 255, 0.22);
+}
+.unlock-dialog .login-dialog-prompt-entry StLabel.hint-text {
+  color: rgba(255, 255, 255, 0.60);
+}
+.unlock-dialog .login-dialog-prompt-label {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 10pt;
+}
+.unlock-dialog .login-dialog-button.switch-user-button {
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.16);
+  border: none;
+  box-shadow: none;
+}
+
+/* ---- Notifications as frosted glass cards ---- */
+.unlock-dialog-notifications-container .notification,
+.unlock-dialog-notifications-container .unlock-dialog-notification-source {
+  background-color: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 18px;
+  color: #fff;
+  box-shadow: none;
+}
+
+/* No visible back button (Esc goes back): don't let it push the field off-center */
+.unlock-dialog .login-dialog-button.cancel-button {
+  width: 0;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: none;
+}
+.unlock-dialog .login-dialog-button-box {
+  spacing: 0;
+}

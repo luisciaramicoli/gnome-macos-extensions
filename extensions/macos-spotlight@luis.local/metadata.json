@@ -1,0 +1,8 @@
+{
+  "uuid": "macos-spotlight@luis.local",
+  "name": "macOS Spotlight",
+  "description": "Busca flutuante estilo Spotlight: apps, arquivos, ajustes e calculadora (Super+Espaço).",
+  "shell-version": ["51"],
+  "settings-schema": "org.gnome.shell.extensions.macos-spotlight",
+  "version": 1
+}
